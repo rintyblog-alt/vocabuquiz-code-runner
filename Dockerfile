@@ -1,12 +1,15 @@
 FROM node:20-slim
 
-# Python・Java・gcc等をインストール
+# Python・Java・gcc・Go・Ruby をインストール
 RUN apt-get update && apt-get install -y \
   python3 \
   python3-pip \
   default-jdk \
   gcc \
   g++ \
+  golang-go \
+  ruby \
+  bash \
   && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
